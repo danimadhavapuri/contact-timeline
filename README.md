@@ -61,7 +61,7 @@ React state management, RESTful APIs, MongoDB integration, and clean UI/UX.
 ---
 
 ## 📂 Project Structure
-
+```
 contact-timeline/
 ├── backend/
 │ ├── models/
@@ -78,7 +78,7 @@ contact-timeline/
 │ ├── postcss.config.cjs
 │ ├── vite.config.js
 │ └── index.html
-
+```
 ---
 
 
